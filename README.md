@@ -34,6 +34,7 @@
 
 ### Output:
 
+<img width="807" height="565" alt="image" src="https://github.com/user-attachments/assets/922137a1-e009-4654-8e64-f5b6584209bc" />
 
 ### Name:
 ### Register Number:
